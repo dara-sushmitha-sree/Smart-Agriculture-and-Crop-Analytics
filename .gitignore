@@ -1,0 +1,25 @@
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local datasets and generated files
+*.csv
+*.jpg
+*.jpeg
+*.png
+*.zip
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+# Local secrets/configuration
+.env
+*.key
+credentials.json
